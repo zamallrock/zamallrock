@@ -40,7 +40,7 @@
 
 ### 📡 Let's Connect
 
-- 📬 Wrapcast: [@zamallrock](https://warpcast.com/zamallrock)
+- 📬 Farcaster: [@zamallrock](https://warpcast.com/zamallrock)
 - 🌍 Website / Portfolio: coming soon...
 - 🧰 Repos worth checking:
 - [Wallet Generator](https://github.com/zamallrockk/wallet_generator.git)
