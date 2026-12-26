@@ -43,9 +43,9 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zamallrock&theme=github_dark" alt="GitHub Stats" height="122" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zamallrock&theme=github_dark" alt="Top Languages by Commit" height="122" />
-  <img src="https://streak-stats.demolab.com/?user=zamallrock&background=0d1117&border=30363d&stroke=30363d&ring=9635da&fire=9635da&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c4b5fd&sideLabels=c9d1d9&dates=8b949e&disable_animations=true" alt="GitHub Streak" height="122" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zamallrock&theme=github_dark" alt="GitHub Stats" width="162" height="95" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zamallrock&theme=github_dark" alt="Top Languages by Commit" width="162" height="95" />
+  <img src="https://streak-stats.demolab.com/?user=zamallrock&background=0d1117&border=30363d&stroke=30363d&ring=9635da&fire=9635da&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c4b5fd&sideLabels=c9d1d9&dates=8b949e&disable_animations=true" alt="GitHub Streak" width="241" height="95" />
 </p>
 
 ## Connect
