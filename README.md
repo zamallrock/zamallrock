@@ -56,6 +56,7 @@
   <a href="https://www.instagram.com/zamallrock/"><img src="https://img.shields.io/badge/Instagram-zamallrock-2A1D29?style=flat-square&labelColor=161B22&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@zamallrock"><img src="https://img.shields.io/badge/TikTok-zamallrock-1B2629?style=flat-square&labelColor=161B22&logo=tiktok&logoColor=25F4EE" alt="TikTok" /></a>
   <a href="https://farcaster.xyz/zamallrock"><img src="https://img.shields.io/badge/Farcaster-zamallrock-251D38?style=flat-square&labelColor=161B22&logo=farcaster&logoColor=9635DA" alt="Farcaster" /></a>
+  <a href="https://x.com/zamallrock"><img src="https://img.shields.io/badge/X-zamallrock-1E2230?style=flat-square&labelColor=161B22&logo=x&logoColor=F0F6FC" alt="X" /></a>
 </p>
 
 <details>
