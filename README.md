@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zamallrock/zamallrock/main/assets/zr-mark.svg" alt="ZR Signature" width="69" align="bottom" />
-  <img src="https://raw.githubusercontent.com/zamallrock/zragy/main/docs/images/mascot-smirk.webp?v=1.3.4-zr" alt="ZR Robot Smirk" width="46" align="bottom" />
+  <img src="https://raw.githubusercontent.com/zamallrock/zamallrock/main/assets/zr-mark.svg" alt="ZR Signature" width="68" />
 </p>
 
 <h1 align="center">zamallrock</h1>
