@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zamallrock/zragy/main/docs/images/zr-signature-logo.svg" alt="ZR Signature" width="60" />
+  <img src="https://raw.githubusercontent.com/zamallrock/zragy/main/docs/images/zr-signature-logo.svg" alt="ZR Signature" width="130" />
 </p>
 
 <h1 align="center">zamallrock</h1>
