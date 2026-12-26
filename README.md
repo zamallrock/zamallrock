@@ -11,6 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/zamallrock?style=flat-square&labelColor=161B22&color=4C1D95" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=zamallrock&style=flat-square&label=views&color=4C1D95" alt="Profile views" />
+  <a href="https://zamallrock.github.io/antigravity-android-zr/"><img src="https://img.shields.io/badge/docs-Antigravity%20ZR-690AAE?style=flat-square&labelColor=161B22&logo=githubpages&logoColor=C4B5FD" alt="Antigravity ZR Pages" /></a>
   <a href="https://zamallrock.github.io/zragy/"><img src="https://img.shields.io/badge/docs-ZRagy%20Pages-690AAE?style=flat-square&labelColor=161B22&logo=githubpages&logoColor=C4B5FD" alt="ZRagy Docs" /></a>
   <a href="https://ko-fi.com/zamallrock"><img src="https://img.shields.io/badge/Ko--fi-support-1E2230?style=flat-square&labelColor=161B22&logo=kofi&logoColor=FF5E5B" alt="Support on Ko-fi" /></a>
 </p>
@@ -21,8 +22,8 @@
 
 | Project | Version | Summary |
 | :--- | :---: | :--- |
-| **[Antigravity ZR](https://github.com/zamallrock/antigravity-android-zr)** | `v2.43.0` | Native ARM64 Android host with ZR Theme & OTA |
-| **[ZRagy](https://github.com/zamallrock/zragy)** ([docs](https://zamallrock.github.io/zragy/)) | `v1.3.4-zr` | Pure Rust Gemini Web relay (`0` local tokens, 1-to-1 sync) |
+| **[Antigravity ZR](https://github.com/zamallrock/antigravity-android-zr)** ([docs](https://zamallrock.github.io/antigravity-android-zr/)) | `v2.43.0` | Native ARM64 Android host with ZR Theme & OTA |
+| **[ZRagy](https://github.com/zamallrock/zragy)** ([docs](https://zamallrock.github.io/zragy/)) | `v1.3.8-zr` | Pure Rust Gemini Web relay (`0` local tokens, 1-to-1 sync, `/zragy-doctor`) |
 | **[ZR Plugins](https://github.com/zamallrock/antigravity-android-zr-plugins)** | `9` | ARM64 catalog (`498` MCP tools, no root) |
 | **[ZR Theme](https://github.com/zamallrock/antigravity-zr-theme)** | `v1.0.13` | 3 WCAG AA dark themes + pure-`std` Rust hooks |
 
